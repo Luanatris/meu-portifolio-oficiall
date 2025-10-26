@@ -24,7 +24,10 @@
                 <img src="images/Logo DATa.png.ico.png" alt="Logo">
             </a>
         </div>
-        <nav class="menu-desktop">
+        <nav class="menu-des<img width="250" height="250" alt="Logo DATa png ico" src="https://github.com/user-attachments/assets/879b62bb-0cd0-48ca-9e08-5bff754097cc" />
+ktop">![rolagem](https://github.com/user-attac<img width="250" height="250" alt="Logo DATa png ico" src="https://github.com/user-attachments/assets/9f37e57b-b1cd-4bea-a6ea-25c9457dbdf5" />
+hments/assets/ff9f26e3-0bd7-4749-a7f0-8b286810eff8)
+
             <ul>
                 <li><a href="#topo">Início</a></li>
                 <li><a href="#especialidades">Especialidades</a></li>
